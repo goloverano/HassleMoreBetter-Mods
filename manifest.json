@@ -1,0 +1,17 @@
+
+{
+  "manifest_version": 1,
+  "repository": {
+    "name": "HassleMoreBetter-Mods",
+    "owner": "goloverano"
+  },
+  "application": {
+    "name": "Hassle More Better",
+    "minimum_version": "1.0.0"
+  },
+  "game": {
+    "name": "Hassle 2",
+    "engine": "Unreal Engine 5.8.4"
+  },
+  "mods": []
+}
