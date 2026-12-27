@@ -18,9 +18,9 @@
       "name": "Оригинальные значки",
       "description": "Возвращает оригинальные значки автомобилей.",
       "chunk_id": 1000,
-      "version": "1.0.2.0",
-      "asset": "HMB-logos-1.0.2.0.zip",
-      "download_url": "https://github.com/goloverano/HassleMoreBetter-Mods/releases/download/v1.0.2.0/HMB-logos-1.0.2.0.zip",
+      "version": "1.0.0",
+      "asset": "HMB-logos-V1.0.0.zip",
+      "download_url": "https://github.com/goloverano/HassleMoreBetter-Mods/releases/download/V1.0.0/HMB-logos-V1.0.0.zip",
       "sha256": "50b23ec5c35af4b556d52fcc0431d38eb69885d9b25db86cf58f992027f27baa",
       "files": [
         "pakchunk1000-Windows_P.pak",
@@ -29,16 +29,34 @@
       ]
     },
     {
+      "id": "names",
+      "name": "Оригинальные названия",
+      "description": "Возвращает оригинальные названия автомобилей.",
+      "chunk_id": 1002,
+      "version": "1.0.0",
+      "asset": "HMB-names-V1.0.0.zip",
+      "download_url": "https://github.com/goloverano/HassleMoreBetter-Mods/releases/download/V1.0.0/HMB-names-V1.0.0.zip",
+      "sha256": "REPLACE_WITH_NAMES_SHA256",
+      "files": [
+        "pakchunk1002-Windows_P.pak",
+        "pakchunk1002-Windows_P.ucas",
+        "pakchunk1002-Windows_P.utoc"
+      ]
+    },
+    {
       "id": "plates",
       "name": "Оригинальные номерные рамки",
       "description": "Возвращает оригинальные номерные рамки.",
       "chunk_id": 1001,
-      "version": "1.0.2.0",
-      "asset": "HMB-plates-1.0.2.0.zip",
-      "download_url": "https://github.com/goloverano/HassleMoreBetter-Mods/releases/download/v1.0.2.0/HMB-plates-1.0.2.0.zip",
-      "sha256": "6c1cfbdad84d680e2d794a9b110fbface18d106b4fa4bc4aaed7ffb637cac812",
+      "version": "1.0.0",
+      "asset": "HMB-plates-V1.0.0.zip",
+      "download_url": "https://github.com/goloverano/HassleMoreBetter-Mods/releases/download/V1.0.0/HMB-plates-V1.0.0.zip",
+      "sha256": "6c1cfbdad84d680e2d794a9b110fbface18d106b4fa4bc4aaed7fffb637cac812",
       "files": [
         "pakchunk1001-Windows_P.pak",
         "pakchunk1001-Windows_P.ucas",
         "pakchunk1001-Windows_P.utoc"
       ]
+    }
+  ]
+}
