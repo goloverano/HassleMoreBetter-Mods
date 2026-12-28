@@ -51,7 +51,7 @@
       "version": "1.0.0",
       "asset": "HMB-plates-V1.0.0.zip",
       "download_url": "https://github.com/goloverano/HassleMoreBetter-Mods/releases/download/V1.0.0/HMB-plates-V1.0.0.zip",
-      "sha256": "6c1cfbdad84d680e2d794a9b110fbface18d106b4fa4bc4aaed7fffb637cac812",
+      "sha256": "6c1cfbdad84d680e2d794a9b110fbface18d106b4fa4bc4aaed7ffb637cac812",
       "files": [
         "pakchunk1001-Windows_P.pak",
         "pakchunk1001-Windows_P.ucas",
